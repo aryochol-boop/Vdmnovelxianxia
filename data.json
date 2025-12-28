@@ -1,0 +1,19 @@
+{
+  "novels": [
+    {
+      "id": 1,
+      "title": "Cahaya Senja",
+      "description": "Kisah tentang kehilangan dan harapan.",
+      "chapters": [
+        {
+          "title": "Bab 1: Awal",
+          "content": "Langit senja memerah ketika ia melangkah pergi..."
+        },
+        {
+          "title": "Bab 2: Kenangan",
+          "content": "Kenangan itu kembali menghantui malamnya..."
+        }
+      ]
+    }
+  ]
+}

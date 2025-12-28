@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Novel App</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>📚 Novelku</h1>
+</header>
+
+<main id="app">
+  <!-- Novel List -->
+  <section id="novelList"></section>
+
+  <!-- Chapter List -->
+  <section id="chapterList" class="hidden">
+    <button class="back" onclick="showNovels()">⬅ Kembali</button>
+    <h2 id="novelTitle"></h2>
+    <ul id="chapters"></ul>
+  </section>
+
+  <!-- Reader -->
+  <section id="reader" class="hidden">
+    <button class="back" onclick="showChapters()">⬅ Bab</button>
+    <h2 id="chapterTitle"></h2>
+    <article id="chapterContent"></article>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

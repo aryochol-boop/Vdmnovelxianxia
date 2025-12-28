@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+header {
+  background: #1e293b;
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+main {
+  padding: 16px;
+}
+
+section {
+  animation: fade 0.2s ease-in-out;
+}
+
+.hidden {
+  display: none;
+}
+
+.novel-card {
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,.06);
+}
+
+.novel-card h3 {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.back {
+  margin-bottom: 10px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+article {
+  line-height: 1.7;
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+@keyframes fade {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
